@@ -16,7 +16,7 @@
 | `/events`                    | `GET`    | OK!   |
 | `/events/:client`            | `GET`    | OK!   |
 | `/events/:client/:check`     | `GET`    | OK!   |
-| `/events/:client/:check`     | `DELETE` |       |
+| `/events/:client/:check`     | `DELETE` | OK!   |
 | `/resolve`                   | `POST`   | OK!   |
 | `/health`                    | `GET`    | OK!   |
 | `/info`                      | `GET`    | OK!   |
