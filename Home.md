@@ -11,7 +11,7 @@
 | `/request`                   | `POST`   | OK!   |
 | `/clients`                   | `GET`    | OK!   |
 | `/clients/:client`           | `GET`    | OK!   |
-| `/clients/:client`           | `DELETE` |       |
+| `/clients/:client`           | `DELETE` | OK!   |
 | `/clients/:client/history`   | `GET`    |       |
 | `/events`                    | `GET`    | OK!   |
 | `/events/:client`            | `GET`    | OK!   |
