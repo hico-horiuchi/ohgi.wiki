@@ -12,7 +12,7 @@
 | `/clients`                   | `GET`    | OK!   |
 | `/clients/:client`           | `GET`    | OK!   |
 | `/clients/:client`           | `DELETE` | OK!   |
-| `/clients/:client/history`   | `GET`    |       |
+| `/clients/:client/history`   | `GET`    | OK!   |
 | `/events`                    | `GET`    | OK!   |
 | `/events/:client`            | `GET`    | OK!   |
 | `/events/:client/:check`     | `GET`    | OK!   |
