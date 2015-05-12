@@ -10,9 +10,10 @@
 | `/checks/:check`             | `GET`    | DONE           |
 | `/request`                   | `POST`   | DONE           |
 | `/clients`                   | `GET`    | DONE           |
+| `/clients`                   | `POST`   | DONE           |
 | `/clients/:client`           | `GET`    | DONE           |
 | `/clients/:client`           | `DELETE` | DONE           |
-| `/clients/:client/history`   | `GET`    | DONE           |
+| `/clients/:client/history`   | `GET`    | -> `history`   |
 | `/events`                    | `GET`    | DONE           |
 | `/events/:client`            | `GET`    | DONE           |
 | `/events/:client/:check`     | `GET`    | DONE           |
