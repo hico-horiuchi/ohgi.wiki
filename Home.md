@@ -10,7 +10,7 @@
 | `/checks/:check`             | `GET`    | DONE           |
 | `/request`                   | `POST`   | DONE           |
 | `/clients`                   | `GET`    | DONE           |
-| `/clients`                   | `POST`   |                |
+| `/clients`                   | `POST`   | -> `jit`       |
 | `/clients/:client`           | `GET`    | DONE           |
 | `/clients/:client`           | `DELETE` | DONE           |
 | `/clients/:client/history`   | `GET`    | -> `history`   |
