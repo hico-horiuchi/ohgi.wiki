@@ -15,9 +15,9 @@
 | `/events/:client/:check`     | `GET`    | DONE           |
 | `/events/:client/:check`     | `DELETE` | DONE           |
 | `/resolve`                   | `POST`   | DONE           |
-| `/results`                   | `GET`    | DOING          |
-| `/results/:client`           | `GET`    | DOING          |
-| `/results/:client/:check`    | `GET`    | DOING          |
+| `/results`                   | `GET`    | DONE           |
+| `/results/:client`           | `GET`    | DONE           |
+| `/results/:client/:check`    | `GET`    | DONE           |
 | `/aggregates`                | `GET`    |                |
 | `/aggregates/:check`         | `GET`    |                |
 | `/aggregates/:check`         | `DELETE` |                |
