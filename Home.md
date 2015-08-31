@@ -18,10 +18,10 @@
 | `/results`                   | `GET`    | DONE           |
 | `/results/:client`           | `GET`    | DONE           |
 | `/results/:client/:check`    | `GET`    | DONE           |
-| `/aggregates`                | `GET`    |                |
-| `/aggregates/:check`         | `GET`    |                |
-| `/aggregates/:check`         | `DELETE` |                |
-| `/aggregates/:check/:issued` | `GET`    |                |
+| `/aggregates`                | `GET`    | DONE           |
+| `/aggregates/:check`         | `GET`    | DONE           |
+| `/aggregates/:check`         | `DELETE` | DONE           |
+| `/aggregates/:check/:issued` | `GET`    | DONE           |
 | `/stashes`                   | `GET`    | -> `silence`   |
 | `/stashes`                   | `POST`   | -> `silence`   |
 | `/stashes/:path`             | `POST`   |                |
